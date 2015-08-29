@@ -56,4 +56,4 @@ com.scmspain.karyon.rest.property.packages = com.example.yourpackage.to.endpoint
 
 ### 4- Example of endpoint and path annotations
 
-See [Endpoint examples](https://github.com/scm-spain/karyon-rest-router/wiki/routing_1.0)
+See [Endpoint examples](https://github.com/scm-spain/karyon-rest-router/wiki/Routing-1.0-Examples)
