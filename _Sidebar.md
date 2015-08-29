@@ -1,6 +1,6 @@
 * [Index](https://github.com/scm-spain/karyon-rest-router/wiki/Index)
 * [Getting Started](https://github.com/scm-spain/karyon-rest-router/wiki/Getting-Started)
-* Routing 1.0
+* Routing 1.x
   * Configure module properties
   * Annotations
   * Supported format params
