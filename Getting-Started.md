@@ -6,7 +6,7 @@ Example of Gradle:
 
 ```groovy
 dependencies {
-       compile 'com.scmspain.karyon:karyon-rest-router:1.0'   
+       compile 'com.scmspain.karyon:karyon-rest-router:1.1'   
 }
 ```
 
