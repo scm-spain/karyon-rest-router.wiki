@@ -5,5 +5,5 @@
   * Annotations
   * Supported format params
   * [Endpoints examples](https://github.com/scm-spain/karyon-rest-router/wiki/Routing-1.0-Examples)
-* [[Serialization]]
+* [[Content serialization]]
 * [[Error Handler]]
