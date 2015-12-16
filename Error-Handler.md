@@ -7,7 +7,7 @@ This error handler has also the responsibility to respond with the appropiate ht
 - If the accept header is bad formed, it will respond  with a not acceptable (406).
 - There isn't a serializer that can handler the format of response requested using the Accept header, it will repond with a not acceptable (406).
 
-All this error will be serialized using the serialization strategy (TODO).
+All this error will be serialized using the serialization strategy.
 
 ## Configuration
 
